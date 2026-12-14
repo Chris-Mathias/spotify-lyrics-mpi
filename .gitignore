@@ -127,3 +127,8 @@ valgrind-*.log
 # --- Outros ---
 .cache/
 *.lock
+
+# --- Dados e binários do projeto ---
+spotify_millsongdata*.csv
+sentiment_mpi
+resumo_sentimentos.txt
